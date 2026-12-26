@@ -3,20 +3,9 @@
 #pragma once
 
 #include <iostream>
-#include <vector>
 #include <string>
-#include <unordered_map>
-#include <utility>
-#include <cmath>
-
-struct Point {
-    double x, y;
-};
-
-struct Edge{
-    int to_node;
-    double cost;
-};
+#include <vector>
+#include "../include/geometry.h"
 
 extern const std::vector<Point> poses;
 

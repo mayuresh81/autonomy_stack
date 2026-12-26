@@ -45,7 +45,7 @@ void Graph::display_graph() {
 
         std::cout << '\n';
     }
-}
+};
 
 double Graph::dist(const Point& a, const Point& b) const {
     return std::abs(a.x - b.x) + std::abs(a.y - b.y);
