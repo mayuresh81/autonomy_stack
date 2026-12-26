@@ -69,3 +69,9 @@ Testing/
 
 # C++ packages
 .vs
+
+# objects
+gazebo_world/graph
+
+# VS Code
+.vscode
