@@ -8,6 +8,7 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 add_executable(Autonomy_Stack
     src/main.cpp
     gazebo_world/graph.cpp
+    src/planner/a_star.cpp
 )
 
 target_include_directories(Autonomy_Stack PRIVATE
